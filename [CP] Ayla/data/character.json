@@ -1,0 +1,44 @@
+{
+  "Changes": [
+    {
+      "LogName": "Ayla - Data/Characters",
+      "Action": "EditData",
+      "Target": "Data/Characters",
+      "When": { "AylaHazir": "true" },
+      "Entries": {
+        "{{Ayla}}": {
+          "DisplayName": "{{i18n:Ayla.DisplayName}}",
+          "Language": "Default",
+          "Gender": "Female",
+          "Age": "Adult",
+          "Manner": "Polite",
+          "SocialAnxiety": "Neutral",
+          "Optimism": "Positive",
+          "IsDarkSkinned": false,
+          "CanBeRomanced": true,
+          "LoveInterest": null,
+          "BirthSeason": "Fall",
+          "BirthDay": 20,
+          "HomeRegion": "Other",
+          "Calendar": "AlwaysShown",
+          "SocialTab": "UnknownUntilMet",
+          "IntroductionsQuest": false,
+          "PerfectionScore": false,
+          "CanSocialize": "TRUE",
+          "CanReceiveGifts": true,
+          "CanVisitIsland": "TRUE",
+          "Breather": true,
+          "Size": { "X": 16, "Y": 32 },
+          "Home": [
+            {
+              "Id": "Default",
+              "Location": "burakyasar18kedi_AylaUpstairs",
+              "Tile": { "X": 5, "Y": 5 },
+              "Direction": "down"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

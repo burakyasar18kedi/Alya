@@ -1,0 +1,10 @@
+{
+  "Changes": [
+    {
+      "LogName": "Ayla - Marriage dialogue (blank)",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/MarriageDialogue{{Ayla}}",
+      "FromFile": "assets/blank.json"
+    }
+  ]
+}

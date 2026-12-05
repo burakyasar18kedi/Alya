@@ -1,0 +1,16 @@
+{
+  "Name": "[CP] Ayla",
+  "Author": "burakyasar18kedi",
+  "Version": "0.1.0",
+  "Description": "Adds Ayla, a warm and sweet-toothed young pastry chef living above her own bakery in East Scarp. Marriage candidate. (WIP)",
+  "UniqueID": "burakyasar18kedi.Ayla",
+  "UpdateKeys": [],
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher",
+    "MinimumVersion": "2.0.0"
+  },
+  "Dependencies": [
+    { "UniqueID": "Rafseazz.RSVCP", "IsRequired": true },
+    { "UniqueID": "LemurKat.EastScarp", "IsRequired": true }
+  ]
+}

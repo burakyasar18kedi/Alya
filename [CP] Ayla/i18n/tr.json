@@ -1,0 +1,19 @@
+{
+  "Ayla.DisplayName": "Ayla",
+
+  "Ayla.Dialogue.Introduction": "Ah, merhaba! Yeni çiftçi sen olmalısın. Ben Ayla, East Scarp'taki küçük pastaneyi işletiyorum.#$b#Canın tatlı bir şey çekerse beni nerede bulacağını biliyorsun.",
+  "Ayla.Dialogue.Mon": "Günaydın. İlk ekmekler fırından çıktı bile, istersen bir uğra.",
+  "Ayla.Dialogue.Mon2": "Aa, sen gelmişsin! Bu sabah yeni bir tarçınlı çörek tarifi denedim... Galiba üç tanesini çoktan yedim. Kalite kontrolü için tabii.$h",
+  "Ayla.Dialogue.Mon4": "Geldin işte! Bugünkü pastadan sana bir dilim ayırdım. Kimseye söyleme, tamam mı? Bu bizim küçük sırrımız.$h#$b#...Tamam, seni beklerken yarısını yedim. Ama diğer yarısı TAMAMEN senin!",
+  "Ayla.Dialogue.Mon6": "Ah! M-merhaba... Ben de tam seni düşünüyordum. Yani, yeni tartı beğenir misin diye! Tartı. Evet.$4",
+  "Ayla.Dialogue.Mon8": "Bugün özel bir şey pişirdim. Kalp şeklinde... İlk senin tatmanı istedim.$l",
+
+  "Ayla.Dialogue.BirthdayGift.Positive": "Doğum günüm için mi? Hatırlamışsın! Çok teşekkür ederim, bütün günümü güzelleştirdin!$h",
+  "Ayla.Dialogue.BirthdayGift.Negative": "Ah... doğum günümde beni düşündüğün için teşekkürler. Gerçekten.",
+
+  "Ayla.Gift.Love": "Aman Tanrım, bu harika! Bayıldım, teşekkür ederim!$h",
+  "Ayla.Gift.Like": "Ne kadar düşüncelisin, teşekkürler!$h",
+  "Ayla.Gift.Dislike": "Ah... teşekkürler, sanırım.",
+  "Ayla.Gift.Hate": "...Bana böyle şeyler vermesen sevinirim.$s",
+  "Ayla.Gift.Neutral": "Teşekkür ederim, çok naziksin."
+}

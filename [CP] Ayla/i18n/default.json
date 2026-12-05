@@ -1,0 +1,19 @@
+{
+  "Ayla.DisplayName": "Ayla",
+
+  "Ayla.Dialogue.Introduction": "Oh, hello! You must be the new farmer. I'm Ayla, I run the little bakery here in East Scarp.#$b#If you ever need something sweet, you know where to find me.",
+  "Ayla.Dialogue.Mon": "Good morning. The first batch of bread is already out of the oven, if you're interested.",
+  "Ayla.Dialogue.Mon2": "Hey, it's you! I tried a new cinnamon roll recipe this morning... I may have eaten three of them already. For quality control, of course.$h",
+  "Ayla.Dialogue.Mon4": "There you are! I saved you a slice of today's cake. Don't tell anyone, okay? It's our little secret.$h#$b#...Fine, I ate half of it while waiting for you. But the other half is ALL yours!",
+  "Ayla.Dialogue.Mon6": "Oh! H-hi... I was just thinking about you. I mean, about whether you'd like the new tart! The tart. Yes.$4",
+  "Ayla.Dialogue.Mon8": "I baked something special today. It's shaped like a heart... I wanted you to be the first to taste it.$l",
+
+  "Ayla.Dialogue.BirthdayGift.Positive": "For my birthday? You remembered! Thank you so much, this made my whole day!$h",
+  "Ayla.Dialogue.BirthdayGift.Negative": "Oh... thank you for thinking of me on my birthday. Really.",
+
+  "Ayla.Gift.Love": "Oh my stars, this is wonderful! I love it, thank you!$h",
+  "Ayla.Gift.Like": "How thoughtful of you, thank you!$h",
+  "Ayla.Gift.Dislike": "Oh... thank you, I suppose.",
+  "Ayla.Gift.Hate": "...I'd rather you didn't give me things like this.$s",
+  "Ayla.Gift.Neutral": "Thank you, that's kind of you."
+}

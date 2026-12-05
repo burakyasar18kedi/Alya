@@ -1,0 +1,25 @@
+{
+  "Changes": [
+    {
+      "LogName": "Ayla - Dialogue (blank)",
+      "Action": "Load",
+      "Target": "Characters/Dialogue/{{Ayla}}",
+      "FromFile": "assets/blank.json"
+    },
+    {
+      "LogName": "Ayla - Dialogue",
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/{{Ayla}}",
+      "Entries": {
+        "Introduction": "{{i18n:Ayla.Dialogue.Introduction}}",
+        "Mon": "{{i18n:Ayla.Dialogue.Mon}}",
+        "Mon2": "{{i18n:Ayla.Dialogue.Mon2}}",
+        "Mon4": "{{i18n:Ayla.Dialogue.Mon4}}",
+        "Mon6": "{{i18n:Ayla.Dialogue.Mon6}}",
+        "Mon8": "{{i18n:Ayla.Dialogue.Mon8}}",
+        "AcceptBirthdayGift_Positive": "{{i18n:Ayla.Dialogue.BirthdayGift.Positive}}",
+        "AcceptBirthdayGift_Negative": "{{i18n:Ayla.Dialogue.BirthdayGift.Negative}}"
+      }
+    }
+  ]
+}
