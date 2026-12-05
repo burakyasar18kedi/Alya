@@ -1,0 +1,18 @@
+{
+  "Changes": [
+    {
+      "LogName": "Ayla - Portrait",
+      "Action": "Load",
+      "Target": "Portraits/{{Ayla}}",
+      "FromFile": "assets/portraits/Ayla.png",
+      "When": { "HasFile:{{FromFile}}": true }
+    },
+    {
+      "LogName": "Ayla - Sprite",
+      "Action": "Load",
+      "Target": "Characters/{{Ayla}}",
+      "FromFile": "assets/sprites/Ayla.png",
+      "When": { "HasFile:{{FromFile}}": true }
+    }
+  ]
+}

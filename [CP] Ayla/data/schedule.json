@@ -1,0 +1,10 @@
+{
+  "Changes": [
+    {
+      "LogName": "Ayla - Schedule (blank)",
+      "Action": "Load",
+      "Target": "Characters/schedules/{{Ayla}}",
+      "FromFile": "assets/blank.json"
+    }
+  ]
+}

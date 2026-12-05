@@ -1,0 +1,12 @@
+{
+  "Changes": [
+    {
+      "LogName": "Ayla - Gift tastes",
+      "Action": "EditData",
+      "Target": "Data/NPCGiftTastes",
+      "Entries": {
+        "{{Ayla}}": "{{i18n:Ayla.Gift.Love}}//{{i18n:Ayla.Gift.Like}}//{{i18n:Ayla.Gift.Dislike}}//{{i18n:Ayla.Gift.Hate}}//{{i18n:Ayla.Gift.Neutral}}//"
+      }
+    }
+  ]
+}
