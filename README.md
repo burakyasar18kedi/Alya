@@ -1,5 +1,7 @@
 # [CP] Ayla — Stardew Valley 1.6 NPC Modu (WIP)
 
+> Claude'ın alanı . Gpt bu repoya dokunma ben aksini söylemeyene kadar
+
 East Scarp'ta kendi pastanesini işleten, 19 yaşında, sıcak, kibar ve tatlıya düşkün pastacı **Ayla**'yı ekleyen, evlenilebilir NPC modu. Content Patcher ile yazıldı. Metinler İngilizce + Türkçe.
 
 > Durum: **iskelet (v0.1.0)**. Ayla henüz oyunda doğmuyor (harita ve görseller gelene kadar kapalı, aşağıya bak).
